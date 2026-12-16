@@ -1,0 +1,110 @@
+/* Variables de diseño: única fuente de color para Tailwind y CSS puro. */
+:root {
+  --ink-rgb: 14 15 14;
+  --bone-rgb: 243 240 233;
+  --signal-rgb: 255 90 31;
+  --steel-rgb: 38 40 37;
+  --muted-rgb: 154 156 150;
+
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html { background: rgb(var(--ink-rgb)); }
+html.menu-open, html.lightbox-open { overflow: hidden; }
+
+/* Lenis: CSS recomendado para scroll suave sin conflictos con scroll-behavior nativo. */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+.lenis.lenis-scrolling iframe { pointer-events: none; }
+
+body { overflow-x: hidden; }
+
+section[id] { scroll-margin-top: 5rem; }
+
+::selection { background: rgb(var(--signal-rgb)); color: rgb(var(--ink-rgb)); }
+
+:focus-visible {
+  outline: 2px solid rgb(var(--signal-rgb));
+  outline-offset: 4px;
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: rgb(var(--ink-rgb)); }
+::-webkit-scrollbar-thumb { background: rgb(var(--steel-rgb)); border: 2px solid rgb(var(--ink-rgb)); border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: rgb(var(--muted-rgb)); }
+
+/* Máscaras para revelado de texto. */
+.line-mask { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+.line-inner { display: block; will-change: transform; }
+
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgb(var(--bone-rgb) / 0.65);
+}
+
+.hairline { height: 1px; background: rgb(var(--bone-rgb) / 0.14); }
+
+
+/* Header: tipografía Poppins. */
+#site-header, #site-header a, #site-header span, #site-header button { font-family: 'Poppins', system-ui, sans-serif; }
+#site-header nav a { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+#site-header nav a span { margin-right: 0.25rem; font-weight: 700; }
+#site-header a[href="#inicio"] span { font-size: 1.4rem; font-weight: 700; letter-spacing: 0.1em; }
+#site-header .btn { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+#site-header a[data-site="whatsapp-header"] { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+
+/* Botones: un solo sistema para todo el sitio. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 58px;
+  padding: 0.5rem 0.6rem 0.5rem 1.75rem;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  font-family: 'Big Shoulders Display', Impact, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+.btn::after {
+  content: '\2197';
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: transform 0.4s var(--ease-out-expo), background-color 0.25s ease, color 0.25s ease;
+}
+.btn:hover::after { transform: rotate(45deg); }
+.btn-primary { background: rgb(var(--signal-rgb)); color: rgb(var(--ink-rgb)); }
+.btn-primary::after { background: rgb(var(--ink-rgb)); color: rgb(var(--signal-rgb)); }
+.btn-primary:hover { background: rgb(var(--bone-rgb)); }
+.btn-ghost { border-color: rgb(var(--bone-rgb) / 0.5); color: rgb(var(--bone-rgb)); }
+.btn-ghost::after { background: rgb(var(--bone-rgb) / 0.14); }
+.btn-ghost:hover { background: rgb(var(--bone-rgb)); border-color: rgb(var(--bone-rgb)); color: rgb(var(--ink-rgb)); }
+.btn-ghost:hover::after { background: rgb(var(--ink-rgb)); color: rgb(var(--bone-rgb)); }
+.btn-sm { min-height: 46px; padding: 0.3rem 0.35rem 0.3rem 1.2rem; gap: 0.7rem; font-size: 1.05rem; }
+.btn-sm::after { width: 1.9rem; height: 1.9rem; font-size: 0.95rem; }
+
+.map-shell { aspect-ratio: 4 / 3; }
+@media (min-width: 640px) { .map-shell { aspect-ratio: 16 / 10; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

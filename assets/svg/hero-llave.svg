@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Llave española técnica">
+  <g fill="none" stroke="#F3F0E9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-35 400 400)">
+    <path d="M356 250h88v320h-88z"/>
+    <path d="M356 570c0 46 20 74 44 74s44-28 44-74"/>
+    <path d="M330 250c-58 0-96-42-96-96s38-96 96-96h16v60h-16c-22 0-36 14-36 36s14 36 36 36h16v60z"/>
+    <path d="M470 250c58 0 96-42 96-96s-38-96-96-96h-16v60h16c22 0 36 14 36 36s-14 36-36 36h-16v60z"/>
+    <path d="M356 300h88M356 340h88"/>
+  </g>
+  <g fill="none" stroke="#FF5A1F" stroke-width="7" stroke-linecap="round" transform="rotate(-35 400 400)">
+    <path d="M356 500h88M372 610h56"/>
+  </g>
+</svg>

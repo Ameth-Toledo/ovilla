@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Bujía técnica">
+  <g fill="none" stroke="#F3F0E9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352 108c0-26 21-48 48-48s48 22 48 48v62H352z"/>
+    <path d="M344 170h112l18 46H326z"/>
+    <path d="M326 216h148v70H326z"/>
+    <path d="M326 286h148v120c0 34-33 62-74 62s-74-28-74-62z"/>
+    <path d="M330 330h140M330 366h140M330 402h140"/>
+    <path d="M400 468v96"/>
+    <path d="M356 564h88"/>
+    <path d="M356 564v44M444 564v76"/>
+  </g>
+  <g fill="none" stroke="#FF5A1F" stroke-width="6" stroke-linecap="round">
+    <path d="M326 240h148M340 552h120"/>
+  </g>
+</svg>

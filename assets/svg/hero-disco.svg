@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Disco de freno con caliper">
+  <g fill="none" stroke="#F3F0E9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="400" cy="400" r="268"/>
+    <circle cx="400" cy="400" r="218"/>
+    <circle cx="400" cy="400" r="92"/>
+    <circle cx="400" cy="400" r="44"/>
+    <g stroke-width="3">
+      <circle cx="400" cy="248" r="12"/><circle cx="508" cy="292" r="12"/>
+      <circle cx="552" cy="400" r="12"/><circle cx="508" cy="508" r="12"/>
+      <circle cx="400" cy="552" r="12"/><circle cx="292" cy="508" r="12"/>
+      <circle cx="248" cy="400" r="12"/><circle cx="292" cy="292" r="12"/>
+    </g>
+    <path d="M594 284h62a30 30 0 0 1 30 30v92h-80z"/>
+    <path d="M594 492h62a30 30 0 0 1-30 30h-32z"/>
+  </g>
+  <g fill="none" stroke="#FF5A1F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M606 314h80v92h-80z"/>
+    <path d="M400 132v50M400 618v50"/>
+  </g>
+</svg>
