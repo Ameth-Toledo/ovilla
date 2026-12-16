@@ -47,3 +47,7 @@ Cada tarjeta abre un lightbox con todas las fotos y videos del trabajo. Navegaci
 ## Librerías CDN (versiones fijas)
 
 Tailwind Play CDN 3.4.17 · Lenis 1.1.20 · GSAP + ScrollTrigger 3.12.5 · Motion 12.23.12 · Three.js 0.160.0 con `GLTFLoader` y `RoomEnvironment` (importmap fijo a jsDelivr).
+
+## SEO y redes
+
+Las meta tags están en el `<head>` de `index.html`. **Antes de publicar**, busca y reemplaza `https://TU-DOMINIO.com` por tu dominio real (canonical, og:url, og:image, twitter:image y JSON-LD). La imagen de portada está en `assets/img/og.jpg` (1200×630) y el icono de iOS en `assets/img/apple-touch-icon.png`.

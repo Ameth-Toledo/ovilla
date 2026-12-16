@@ -7,7 +7,7 @@
    ========================================================================== */
 const CONFIG = {
   name: 'Ovilla',
-  location: 'México',
+  location: 'Tuxtla Gutiérrez, Chiapas',
   phoneDisplay: '+52 1 961 179 3382',
   phoneHref: 'tel:+529611793382',
   whatsappDisplay: '+52 1 961 179 3382',
